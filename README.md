@@ -1,4 +1,3 @@
-side note : wip
 <p align="center">
   <img width="1000" height="30" alt="piano-graphics" src="https://github.com/user-attachments/assets/a1a6c7f7-9204-4540-b5ea-59bf7d381e92" />
 </div>
@@ -92,7 +91,7 @@ summarized...
   [ᴘʀɴꜱ.ᴘᴀɢᴇ](https://en.pronouns.page/@kittyrascal)
 ᯓ★
 
-  <br><br>
+  <br>
   ɪ'ᴍ ᴄᴇʀᴛᴀɪɴʟʏ ᴏꜰꜰʟɪɴᴇ ᴀᴛ ᴛʜᴇꜱᴇ ʜᴏᴜʀꜱ : 
 <br>ᴏɴ ᴡᴇᴇᴋᴅᴀʏꜱ...
 <br>3 AM - 7 AM
