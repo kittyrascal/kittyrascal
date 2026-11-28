@@ -61,6 +61,7 @@ summarized...
 <br>Shows ; **Skins** , Death Note , 
 <br>Games ; Class of '09 , Minecraft , Yandere Simulator
 <br>Music ;  Mitski , **Oasis** , **The Beatles** , Lana Del Rey , Big Thief , **Alex G** , Radiohead , The Smiths , TV Girl and more
+<br>Literature ; **The Hunger Games**
 <br>Graphic novels ; Detective Comics
 <br>Movies ; Water Lilies
 <br><br>
